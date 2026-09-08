@@ -249,3 +249,8 @@ wrong `systems`.
 
 * `DESIGN.md` — the decisions worth arguing about, with measurements.
 * `EVIDENCE.md` — the actual result from the last run, machine-readable.
+
+## Support
+
+None. v0.1 proof of concept, no SLA, no promises. Issues welcome, answers not
+guaranteed.
